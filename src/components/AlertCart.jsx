@@ -1,4 +1,4 @@
-import { timeAgo, DISASTER_ICONS, haversine, SEVERITY_CONFIG } from "../utils/emergencyAlertUtils";
+import { timeAgo, DISASTER_ICONS, haversine, SEVERITY_CONFIG } from "../utils/Emergencyalertutils";
 
 
 

@@ -3,7 +3,7 @@ import StatCard from "../components/StatCard";
 import AlertCard from "../components/AlertCart";
 import NotificationToast from "../components/NotificationTemporary";
 
-import { haversine, MOCK_DISASTERS } from "../utils/emergencyAlertUtils";
+import { haversine, MOCK_DISASTERS } from "../utils/Emergencyalertutils";
 
 
 

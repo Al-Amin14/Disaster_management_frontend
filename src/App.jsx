@@ -4,7 +4,7 @@ import Home from "./pages/Home";
 import Signup from "./pages/Signup";
 import Login from "./pages/Login";
 import About from "./pages/About";
-import EmergencyAlerts from "./pages/emergencyalert";
+import EmergencyAlerts from "./pages/Emergencyalert";
 
 import Dashboard from "./pages/Dashboard";
 import ProtectedRoute from "./components/ProtectedRoute";
